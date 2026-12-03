@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="data:,">
-  <title>Tridoku · Quick Solve</title>  <script type="module" crossorigin src="../assets/quick-Batd-Blz.js"></script>
-  <link rel="modulepreload" crossorigin href="../assets/daily-view-DIs45_PJ.js">
-  <link rel="modulepreload" crossorigin href="../assets/read-track-save-BPZ4SeQB.js">
-  <link rel="modulepreload" crossorigin href="../assets/track-bridge-BoLr3LNb.js">
+  <title>Tridoku · Quick Solve</title>  <script type="module" crossorigin src="../assets/quick-DhVcanJT.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/daily-view-hLiS7VVh.js">
+  <link rel="modulepreload" crossorigin href="../assets/read-track-save-DdsFWFoY.js">
+  <link rel="modulepreload" crossorigin href="../assets/track-bridge-I-gmxWO9.js">
   <link rel="stylesheet" crossorigin href="../assets/track-bridge-BRCAp4Et.css">
   <link rel="stylesheet" crossorigin href="../assets/quick-DVDmxptU.css">
 </head>
@@ -29,11 +29,11 @@
       <section class="board-panel" aria-labelledby="context-heading">
         <div class="panel-heading"><div><p class="eyebrow">YOUR PUZZLE</p><h2 id="context-heading">Find A and B</h2></div><button id="zoom" data-enlarged="false">Enlarge board</button></div>
         <p class="secondary">Use the clues to find the two marked cells. <button type="button" id="quick-rules-jump" class="quick-rules-jump">How to play</button></p>
-        <div class="target-controls" role="group" aria-label="Editable targets"><button id="target-a" data-target="0" aria-pressed="false">A · Top tip</button><button id="target-b" data-target="67" aria-pressed="false">B · Bottom left</button></div>
+        <div class="target-controls" role="group" aria-label="Spaces A and B"><button id="target-a" data-target="0" aria-pressed="false">A · Top tip</button><button id="target-b" data-target="67" aria-pressed="false">B · Bottom left</button></div>
         <p id="board-conflict" class="board-conflict" aria-hidden="true" hidden>This number conflicts with another number. You can change it.</p>
         <div id="board-rest" class="board-rest" hidden>Challenge paused. Your in-tab progress is retained.</div>
         <p id="board-zoom-help" class="secondary" role="status" hidden>Scroll inside the board to see the rest.</p>
-        <div id="board-viewport" class="board-viewport" tabindex="0" role="region" aria-label="Read-only puzzle board. Scroll within it when enlarged."><div id="board"></div></div>
+        <div id="board-viewport" class="board-viewport" tabindex="0" role="region" aria-label="Puzzle board. Use the A and B buttons to choose a space. Scroll to see more when enlarged."><div id="board"></div></div>
 
       </section>
 
@@ -42,16 +42,16 @@
         <div id="editor">
           <p class="secondary">Choose A or B, then enter a number or pencil mark.</p>
           <div class="selection"><h3 id="selection-title">Choose A or B</h3><p id="selection-content" class="secondary">Only A and B can be filled in.</p></div>
-          <div class="quick-editor-targets" role="group" aria-label="Choose a target for entry"><button id="editor-target-a" aria-pressed="false">A</button><button id="editor-target-b" aria-pressed="false">B</button></div>
+          <div class="quick-editor-targets" role="group" aria-label="Choose A or B"><button id="editor-target-a" aria-pressed="false">A</button><button id="editor-target-b" aria-pressed="false">B</button></div>
           <div class="mode-controls" role="group" aria-label="Entry mode"><button id="mode-numbers" data-mode="numbers" aria-pressed="true">Numbers</button><button id="mode-notes" data-mode="notes" aria-pressed="false">Pencil marks</button></div>
           <p id="entry-help" class="secondary" role="status" aria-live="polite" hidden></p>
           <div class="keypad" role="group" aria-label="Number entry"><button data-digit="1" disabled>1</button><button data-digit="2" disabled>2</button><button data-digit="3" disabled>3</button><button data-digit="4" disabled>4</button><button data-digit="5" disabled>5</button><button data-digit="6" disabled>6</button><button data-digit="7" disabled>7</button><button data-digit="8" disabled>8</button><button data-digit="9" disabled>9</button><button id="erase" disabled>Erase</button></div>
           <div class="edit-actions"><button id="undo" disabled>Undo</button></div>
           <details class="keyboard-help"><summary>Keyboard shortcuts</summary><p>Tab to A or B and press Enter or Space to choose it. Use 1–9 to enter numbers, N to switch mode, Delete to erase, and ⌘/Ctrl-Z to undo.</p></details>
-          <details id="conflict-feedback-options"><summary>Rule-conflict feedback</summary><p>Applies to Classic and Quick Solve in this browser. A correct finished puzzle is still recognized automatically. Hints may reveal guidance.</p><fieldset><legend>Show rule conflicts as you play?</legend><div class="feedback-choice-buttons"><button type="button" data-feedback-choice="show" aria-pressed="true">Show conflicts</button><button type="button" data-feedback-choice="hide" aria-pressed="false">Hide conflicts</button></div></fieldset><p data-feedback-status role="status" aria-live="polite"></p><button type="button" data-feedback-retry hidden>Try saving this choice again</button></details>
+          <details id="conflict-feedback-options"><summary>Rule warnings</summary><p>This applies to Classic and Quick Solve in this browser. If you hide warnings, you can still ask for hints, and the game will still tell you when you’ve solved the puzzle.</p><fieldset><legend>Show rule warnings as you play?</legend><div class="feedback-choice-buttons"><button type="button" data-feedback-choice="show" aria-pressed="true">Show warnings</button><button type="button" data-feedback-choice="hide" aria-pressed="false">Hide warnings</button></div></fieldset><p data-feedback-status role="status" aria-live="polite"></p><button type="button" data-feedback-retry hidden>Try saving this choice again</button></details>
           <div id="conflicts" class="conflict-message" hidden></div>
-          <p id="incomplete" class="incomplete" hidden>Both targets are entered, but the challenge is not complete. Revisit your deductions or use a free hint.</p>
-          <details id="hint-details" open><summary>Free hints</summary><p class="secondary">Hints are free and guide your reasoning. The final step reveals the answer. Asking for a hint means this attempt cannot earn a no-hints achievement.</p><div id="hints"></div><button id="hint" disabled>Choose a target for hints</button><p id="assistance" class="secondary">No hints requested.</p></details>
+          <p id="incomplete" class="incomplete" hidden>A and B are filled, but the numbers don’t both fit. Check the clues or try a hint.</p>
+          <details id="hint-details" open><summary>Free hints</summary><p class="secondary">Start with a nudge or keep going to see the answer. To earn a no-hints achievement, finish this game without using a hint.</p><div id="hints"></div><button id="hint" disabled>Choose A or B for a hint</button><p id="assistance" class="secondary">No hints requested.</p></details>
           <div class="session-actions"><button id="pause">Pause</button><button id="done">Done for now</button><button id="restart">Restart challenge</button></div>
         </div>
         <section id="state-panel" class="state-panel" aria-labelledby="state-heading" hidden><p id="state-eyebrow" class="eyebrow"></p><h2 id="state-heading" tabindex="-1"></h2><p id="state-description"></p><p id="result-assistance" class="secondary"></p><div class="session-actions"><button id="resume">Resume challenge</button><button id="library-next" type="button" hidden>Next challenge</button><button id="result-done">Done for now</button><button id="replay">Replay challenge</button></div></section>
