@@ -1,53 +1,58 @@
 {
   "schema": 1,
   "kind": "tridoku-local-beta-bundle",
-  "bundleId": "21d0dc30096b8269f2d1988509faab95cb89ed7a9a6185f48909a911a022a329",
+  "bundleId": "a7c2418de7e1c6b0168e5f3193933bb2ad33325d8e8b9680253d05f3ef6d89a5",
   "entry": "app/index.html",
   "files": [
     {
       "path": "app/classic.html",
-      "bytes": 1048,
-      "sha256": "b9f1a886b648a0c5712f5931802f97b0cd06239a0e44f877546a665ef8f8d284"
+      "bytes": 1124,
+      "sha256": "9cd6aee933903a52f16e57685711b2cb20f8e8d4f6656cc1ba5c5fed751692d1"
     },
     {
       "path": "app/index.html",
-      "bytes": 9931,
-      "sha256": "0f2a9f248f582c3825e7e5b6a37fa5367791a45ff1f9417cfb5266f48a43920a"
+      "bytes": 10007,
+      "sha256": "888cfd21aa41d2a6b8076f6dc378a655e4e954dfff9a85dd8028bfbd28603a2b"
     },
     {
       "path": "app/quick.html",
       "bytes": 10014,
-      "sha256": "b272165b78ab2e99c0ead56bfd65cae291da0f3fd03d9bdb2c876f071c2e8b6f"
+      "sha256": "dd7b10a3fbdfe71bd80214393913c6800c9cd9aaf51cc1a80cac2d2c137c2c13"
     },
     {
-      "path": "assets/classic-G-F1d_Sc.css",
+      "path": "assets/board-BjN3gy8h.js",
+      "bytes": 3145,
+      "sha256": "879d53efcc5d5257fdffd2c751bce624ecc9cce6a3f2501b0b26c5418b764de6"
+    },
+    {
+      "path": "assets/classic-C-MgOVb1.js",
+      "bytes": 69922,
+      "sha256": "70c0fdc40dcf9d4462983823f3c18100f109da4e88b1314971b88b59cae5c5d2"
+    },
+    {
+      "path": "assets/classic-dwyvKCir.css",
       "bytes": 22441,
-      "sha256": "800ed8477e51fe6619628323a70a8caf6e8ee5393d202970810445d11d8fecb2"
+      "sha256": "c6761e6a1f82531f719e4685e5506e28076e26bd104a5c7fec95aba1b19d4ba7"
     },
     {
-      "path": "assets/classic-QgHnQF_O.js",
-      "bytes": 72637,
-      "sha256": "70bdd775c6e5ddb57a3b7600fbb2e19ac4fd8fb803f5c6458987e2874148536a"
+      "path": "assets/daily-view-CXHc0Wn8.js",
+      "bytes": 541603,
+      "sha256": "592c987b82f40ba23f2b96ab1851a72d3fc48904740f5bd5f850e78d95546d98"
     },
     {
-      "path": "assets/daily-view-BFvZLtQB.js",
-      "bytes": 539424,
-      "sha256": "9b3d62544d7eb9724760858f9ad95ce1966cc26ad908d0a22743adf788bf93e7"
+      "path": "assets/home-CA4x-FMz.js",
+      "bytes": 35861,
+      "sha256": "470d536698a39fab3ebc2d9bdf18a73632f10cab3cdd345512e236667035205e"
     },
     {
-      "path": "assets/home-BsfAMesi.css",
-      "bytes": 31509,
-      "sha256": "0ac08f6593dab33156b1610cd7cbc9c9e0a34367ec846d49c8786efb5dac5b23"
+      "path": "assets/home-D2gHHw-A.css",
+      "bytes": 33191,
+      "sha256": "1654f19d13a2bf5455eccbc08288a62dc2a4a2659880cf6d15ee3db406e52d06"
     },
     {
-      "path": "assets/home-DsSwpWjv.js",
-      "bytes": 35603,
-      "sha256": "d64ef84f46d5964bcf7c8fbfe04692a564a80a99f2e461f96cf155f86d07db75"
-    },
-    {
-      "path": "assets/quick-COPRjeyX.js",
-      "bytes": 44989,
-      "sha256": "d8acc17dd3e87c736f9a0ed4321b22f050cf352de2e85857e9fa93e82b6bb6f9"
+      "path": "assets/quick-BuXuCy8-.js",
+      "bytes": 44994,
+      "sha256": "db92612e5110cf8fc196ba3b1ffe19af32e34509623fe03522e92cb7a2ab2545"
     },
     {
       "path": "assets/quick-CwhG2lSO.css",
@@ -55,9 +60,9 @@
       "sha256": "a2a3598f76add330da7ab0ebdda5e28ef16151b14d7eeb26fbdbfaccb05996e4"
     },
     {
-      "path": "assets/read-track-save-DydJyxqN.js",
+      "path": "assets/read-track-save-ZPaR9c-k.js",
       "bytes": 6308,
-      "sha256": "390a9f4f5286078937e7b50a6a0b10ed09038618e940b79d3a077f309955fe0b"
+      "sha256": "56788395682823ff0c9f5d8e9a1c8e60f9cb68346e21d9397317ed733c8fbf0b"
     },
     {
       "path": "assets/track-bridge-BRCAp4Et.css",
@@ -65,9 +70,9 @@
       "sha256": "9ba4152b8740b8590ef89bdb40b4193bb774a7c62526042ab4919771d6fc82ef"
     },
     {
-      "path": "assets/track-bridge-EOM_93j4.js",
-      "bytes": 14671,
-      "sha256": "bd1b3973b2349dad4a7f9e323ced97621c3629cf67979dbe1cff649c6e55f04d"
+      "path": "assets/track-bridge-CWJBlY7w.js",
+      "bytes": 12514,
+      "sha256": "de59c72f4dee6f0c1f9f6591d4267b7768c7051ff895a9c614e6dff33c79f58e"
     },
     {
       "path": "build-audit.json",
