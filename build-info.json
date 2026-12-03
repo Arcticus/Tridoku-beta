@@ -1,63 +1,63 @@
 {
   "schema": 1,
   "kind": "tridoku-local-beta-bundle",
-  "bundleId": "d1887359158babec6a46370e7ef143e2dff488c9bcdfb442e1b83e0fdc8d09b2",
+  "bundleId": "21d0dc30096b8269f2d1988509faab95cb89ed7a9a6185f48909a911a022a329",
   "entry": "app/index.html",
   "files": [
     {
       "path": "app/classic.html",
       "bytes": 1048,
-      "sha256": "c640875ba5e37583e492e4f18db1456914f9ddbfe2de6e38abf52584eedb54a9"
+      "sha256": "b9f1a886b648a0c5712f5931802f97b0cd06239a0e44f877546a665ef8f8d284"
     },
     {
       "path": "app/index.html",
-      "bytes": 9303,
-      "sha256": "1bd87d2752844305951627d07918ac15e7265badfaf4fc7d7529a72f9efdcbc2"
+      "bytes": 9931,
+      "sha256": "0f2a9f248f582c3825e7e5b6a37fa5367791a45ff1f9417cfb5266f48a43920a"
     },
     {
       "path": "app/quick.html",
-      "bytes": 9878,
-      "sha256": "1ac36d0fb7fdfb4aa921f9196aec55e324c805de0760d7046cc4b3736a0760a1"
+      "bytes": 10014,
+      "sha256": "b272165b78ab2e99c0ead56bfd65cae291da0f3fd03d9bdb2c876f071c2e8b6f"
     },
     {
-      "path": "assets/classic-BDCB3YY1.js",
-      "bytes": 72495,
-      "sha256": "f541a8d18a2e35a1c5408c4d0693d8e7443baf4b8bcd70657dfd5c6858004fbd"
+      "path": "assets/classic-G-F1d_Sc.css",
+      "bytes": 22441,
+      "sha256": "800ed8477e51fe6619628323a70a8caf6e8ee5393d202970810445d11d8fecb2"
     },
     {
-      "path": "assets/classic-BnFP5tbn.css",
-      "bytes": 22299,
-      "sha256": "05eb4769c32d71c4888324bebdd56d1f37c4885871881ea02d164a738e0693e5"
+      "path": "assets/classic-QgHnQF_O.js",
+      "bytes": 72637,
+      "sha256": "70bdd775c6e5ddb57a3b7600fbb2e19ac4fd8fb803f5c6458987e2874148536a"
     },
     {
-      "path": "assets/daily-view-hLiS7VVh.js",
-      "bytes": 539432,
-      "sha256": "5f3b082a6cdcac5c20fc76d0610dfa3a8b9d56f57c35a7ff0dbb2dc61f5b31cf"
+      "path": "assets/daily-view-BFvZLtQB.js",
+      "bytes": 539424,
+      "sha256": "9b3d62544d7eb9724760858f9ad95ce1966cc26ad908d0a22743adf788bf93e7"
     },
     {
-      "path": "assets/home-Dg5pozbE.js",
-      "bytes": 32993,
-      "sha256": "6557772eb534a222bc936a5889af8b0867c5727862fb2d025a8793449183b5ac"
+      "path": "assets/home-BsfAMesi.css",
+      "bytes": 31509,
+      "sha256": "0ac08f6593dab33156b1610cd7cbc9c9e0a34367ec846d49c8786efb5dac5b23"
     },
     {
-      "path": "assets/home-QQMTiXCp.css",
-      "bytes": 30444,
-      "sha256": "053fbbea0a2a1ac667ef8387eb5afcb380fb359c7da8fbfd19e9e85b3f9564c8"
+      "path": "assets/home-DsSwpWjv.js",
+      "bytes": 35603,
+      "sha256": "d64ef84f46d5964bcf7c8fbfe04692a564a80a99f2e461f96cf155f86d07db75"
     },
     {
-      "path": "assets/quick-DVDmxptU.css",
-      "bytes": 23114,
-      "sha256": "b48fcdac5efd27301daed1499bb359ea617981edb39b92b694daead2e075316b"
+      "path": "assets/quick-COPRjeyX.js",
+      "bytes": 44989,
+      "sha256": "d8acc17dd3e87c736f9a0ed4321b22f050cf352de2e85857e9fa93e82b6bb6f9"
     },
     {
-      "path": "assets/quick-DhVcanJT.js",
-      "bytes": 44991,
-      "sha256": "5392dd6f04c7ed46d47fff53772ec9ca5a8f9a81ec1d52aa44a9e9134c0962f7"
+      "path": "assets/quick-CwhG2lSO.css",
+      "bytes": 23256,
+      "sha256": "a2a3598f76add330da7ab0ebdda5e28ef16151b14d7eeb26fbdbfaccb05996e4"
     },
     {
-      "path": "assets/read-track-save-DdsFWFoY.js",
+      "path": "assets/read-track-save-DydJyxqN.js",
       "bytes": 6308,
-      "sha256": "b456878b01b5b33a6e2eecb4df9aeeb7e8071537ec8c859e78bf80db2d436b2c"
+      "sha256": "390a9f4f5286078937e7b50a6a0b10ed09038618e940b79d3a077f309955fe0b"
     },
     {
       "path": "assets/track-bridge-BRCAp4Et.css",
@@ -65,14 +65,14 @@
       "sha256": "9ba4152b8740b8590ef89bdb40b4193bb774a7c62526042ab4919771d6fc82ef"
     },
     {
-      "path": "assets/track-bridge-I-gmxWO9.js",
-      "bytes": 14146,
-      "sha256": "829c6d3293c11ca6fbccecbb772a378c650e23866cfe7cc85ebf7878642ead74"
+      "path": "assets/track-bridge-EOM_93j4.js",
+      "bytes": 14671,
+      "sha256": "bd1b3973b2349dad4a7f9e323ced97621c3629cf67979dbe1cff649c6e55f04d"
     },
     {
       "path": "build-audit.json",
-      "bytes": 5817,
-      "sha256": "7b92ffb71f037b43a36f8949ba9e0d57cbbb71396194388a0e072878f6b381b2"
+      "bytes": 5875,
+      "sha256": "96e0442ea72b09b16c7f17a7220648bb030c2de573cd577c7ae28dc2957fa5b4"
     }
   ]
 }
