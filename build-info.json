@@ -1,43 +1,43 @@
 {
   "schema": 1,
   "kind": "tridoku-local-beta-bundle",
-  "bundleId": "fc9e6946e0a12b1d95ade56ccfeba080ec9390aa40f3a02722ec422d91706e70",
+  "bundleId": "c9a88303e4a2b8fff0a67e7792093d7a834cea78d567f9fd3b583e6250164536",
   "entry": "app/index.html",
   "files": [
     {
       "path": "app/classic.html",
       "bytes": 1048,
-      "sha256": "2e60e90fb813252c98343c0ea6616c32d020e068756306d5638ff1baa47498c8"
+      "sha256": "c60ec3a7e5272a1c93b617522d55118dbe594c202bb93b1ee3f38f0976e230a6"
     },
     {
       "path": "app/index.html",
       "bytes": 9333,
-      "sha256": "d1ddba7464cedf33244b44c70c86b3beb6a3f53e9c53ca044ae6c414b04be1b9"
+      "sha256": "9fa318bfe50996091f35bd3ed739362f269ed8ca09c91012ec7ae8048475e4b4"
     },
     {
       "path": "app/quick.html",
-      "bytes": 9187,
-      "sha256": "f6627f35541f40fac81ec705c21966646045cb3bb66f85971be1d54ed87b7d75"
+      "bytes": 9882,
+      "sha256": "2073d0950f02674c68ed3e0269bba2f01135db8f8fcd8ee2d51f1f206ddd9432"
     },
     {
-      "path": "assets/classic-BqLgnhar.js",
-      "bytes": 71279,
-      "sha256": "d63059355ddb3b91c957ebe526345f6b6dadc4b4a2ea5efe29d6e82fe8292586"
+      "path": "assets/classic-BnFP5tbn.css",
+      "bytes": 22299,
+      "sha256": "05eb4769c32d71c4888324bebdd56d1f37c4885871881ea02d164a738e0693e5"
     },
     {
-      "path": "assets/classic-C7QwQBMF.css",
-      "bytes": 22140,
-      "sha256": "400b8ac20188695932077b9b2b3318e6bb74385a13b2c686245df1444bab4954"
+      "path": "assets/classic-BnfNi3kK.js",
+      "bytes": 72470,
+      "sha256": "e084878819fc320313c96d39ac17eb505768dc87e7d32cc9812cef07e7abe90b"
     },
     {
-      "path": "assets/daily-view-BOEasamP.js",
-      "bytes": 526732,
-      "sha256": "686c3f0f29a3c19a04847b5683bea485f70fe4e50476839c5e2f4e2662596796"
+      "path": "assets/daily-view-DIs45_PJ.js",
+      "bytes": 539590,
+      "sha256": "9360a55063eb4a60254c5e32fc8ed75595513d92aed9ae6cbee03ee302284203"
     },
     {
-      "path": "assets/home-BvNe6sZm.js",
+      "path": "assets/home-DeubJBbH.js",
       "bytes": 33239,
-      "sha256": "79ed75cec5d96f564be4414e3303b3769bdf0615fb2d149e1bb6709aecd02c6d"
+      "sha256": "f45511707e998b95401698d48e6f13ce27e5602ba442566a2e4d9e60c73de2cb"
     },
     {
       "path": "assets/home-QQMTiXCp.css",
@@ -45,19 +45,19 @@
       "sha256": "053fbbea0a2a1ac667ef8387eb5afcb380fb359c7da8fbfd19e9e85b3f9564c8"
     },
     {
-      "path": "assets/quick-Bp5tBoBb.js",
-      "bytes": 44069,
-      "sha256": "80f0bfbb1ab90e90999800e526f96db0e8feb6bfd76ff01599c41295ebf57ee9"
+      "path": "assets/quick-Batd-Blz.js",
+      "bytes": 45167,
+      "sha256": "f1a2c1afe698d87977e07dbbbc60fac8f41b410f0d74c0fbcdaba57439f640db"
     },
     {
-      "path": "assets/quick-Kxr32B_1.css",
-      "bytes": 22761,
-      "sha256": "b34e6072153ef66b71f4764d47b5ff0fde23d4a67ed046a56baf0b1b6f9fcb35"
+      "path": "assets/quick-DVDmxptU.css",
+      "bytes": 23114,
+      "sha256": "b48fcdac5efd27301daed1499bb359ea617981edb39b92b694daead2e075316b"
     },
     {
-      "path": "assets/read-track-save-geBaRKgw.js",
+      "path": "assets/read-track-save-BPZ4SeQB.js",
       "bytes": 6308,
-      "sha256": "c36049d8084002854201345643952140e3e620be34e60cc1cba6487594c12f17"
+      "sha256": "da3a435ee382e20ba0732d5904073e4a9e0095e151af59711013731fcbe82832"
     },
     {
       "path": "assets/track-bridge-BRCAp4Et.css",
@@ -65,14 +65,14 @@
       "sha256": "9ba4152b8740b8590ef89bdb40b4193bb774a7c62526042ab4919771d6fc82ef"
     },
     {
-      "path": "assets/track-bridge-CG38Sffw.js",
-      "bytes": 11989,
-      "sha256": "0b878fd8dcf17dca22c6f2e7b9536d8da4613a342b74c8c6f3efbd885ae144a2"
+      "path": "assets/track-bridge-BoLr3LNb.js",
+      "bytes": 14146,
+      "sha256": "ef2ebbc87b4b0701b87a496f82e97973fb0f410dd9dfd6a0407bc06d84e09dc2"
     },
     {
       "path": "build-audit.json",
-      "bytes": 5746,
-      "sha256": "a76846d94d9e1d8eb2c15c10c883cb0083ad0f8242771fa118cad18ea17af9de"
+      "bytes": 5817,
+      "sha256": "7b92ffb71f037b43a36f8949ba9e0d57cbbb71396194388a0e072878f6b381b2"
     }
   ]
 }
