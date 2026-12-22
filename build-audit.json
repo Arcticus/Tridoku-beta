@@ -84,6 +84,7 @@
     "app/tutorial-board.ts",
     "app/tutorial-model.ts",
     "app/tutorial-offer.ts",
+    "content/daily/beta-restart.json",
     "content/daily/catalog.json",
     "content/quick/quick-1040-a.json",
     "content/quick/quick-1173-a.json",
