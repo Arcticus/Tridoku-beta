@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="data:,">
-  <title>Tridoku · Quick Solve</title>  <script type="module" crossorigin src="../assets/quick-CHAY2xlJ.js"></script>
-  <link rel="modulepreload" crossorigin href="../assets/daily-view-CC2OGR3w.js">
-  <link rel="modulepreload" crossorigin href="../assets/read-track-save-DkPC4j1h.js">
-  <link rel="modulepreload" crossorigin href="../assets/track-bridge-ISsuCrGZ.js">
+  <title>Tridoku · Quick Solve</title>  <script type="module" crossorigin src="../assets/quick-Dl0WFJww.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/daily-view-BMR2U-e7.js">
+  <link rel="modulepreload" crossorigin href="../assets/read-track-save-kf74zjQ8.js">
+  <link rel="modulepreload" crossorigin href="../assets/track-bridge-BMZE3ukv.js">
   <link rel="stylesheet" crossorigin href="../assets/daily-view-BRoATcJm.css">
-  <link rel="stylesheet" crossorigin href="../assets/track-bridge-BRCAp4Et.css">
-  <link rel="stylesheet" crossorigin href="../assets/quick-uaACZF_E.css">
+  <link rel="stylesheet" crossorigin href="../assets/track-bridge--Io8OTRl.css">
+  <link rel="stylesheet" crossorigin href="../assets/quick-Cnln2DR3.css">
 </head>
 <body class="quick-v2">
   <a class="skip" id="skip-targets" href="#target-a" hidden>Skip to target choices</a>
@@ -29,23 +29,25 @@
     <section class="review-grid" id="game-surface" aria-label="Quick challenge" hidden>
       <section id="state-panel" class="state-panel" aria-labelledby="state-heading" hidden><p id="state-eyebrow" class="eyebrow"></p><h2 id="state-heading" tabindex="-1"></h2><p id="state-description"></p><p id="result-assistance" class="secondary"></p><div class="session-actions"><button id="resume">Resume challenge</button><button id="library-next" type="button" hidden>Next challenge</button><button id="result-done">Done for now</button><button id="replay">Replay challenge</button></div></section>
       <section class="board-panel" aria-labelledby="context-heading">
-        <div class="panel-heading quick-board-heading"><h2 id="context-heading">Find A and B</h2><div class="quick-board-tools"><button type="button" id="quick-rules-jump" class="quick-rules-jump">Rules</button><button id="zoom" data-enlarged="false">Enlarge board</button></div></div>
+        <div class="panel-heading quick-board-heading"><div><h2 id="context-heading">Find A and B</h2><p id="quick-start" class="quick-start" hidden>Tap a tile, then a number.</p></div><div class="quick-board-tools"><button id="quick-demo" class="quick-rules-jump" type="button" aria-expanded="false" aria-controls="quick-rule-demo" hidden>Rule demo</button><button type="button" id="quick-rules-jump" class="quick-rules-jump">Rules</button><button id="zoom" data-enlarged="false">Enlarge board</button></div></div>
         <div id="board-rest" class="board-rest" hidden>Challenge paused. Your in-tab progress is retained.</div>
         <p id="board-zoom-help" class="secondary" role="status" hidden>Scroll inside the board to see the rest.</p>
-        <div id="board-viewport" class="board-viewport" tabindex="0" role="region" aria-label="Puzzle board. Use the A and B buttons to choose a space. Scroll to see more when enlarged."><div id="board"></div></div>
+        <div id="board-viewport" class="board-viewport" tabindex="0" role="region" aria-label="Puzzle board. Scroll to see more when enlarged."><div id="board"><div id="board-graphic"></div><div id="board-targets" role="group" aria-label="Choose a tile on the puzzle" hidden></div></div></div>
+        <div id="quick-hint-board-slot"></div>
 
       </section>
 
       <section class="hint-panel" id="quick-controls" tabindex="-1" aria-label="Quick Solve controls">
         <div class="progress-row sr-only"><h2 id="progress">0 / 2 spots filled</h2></div>
         <div id="editor">
+          <div id="quick-rule-demo" class="quick-rule-demo" hidden><p>A is inside the highlighted triangle. Every region uses the numbers 1–9 once. Look for a number that hasn’t been used there.</p><button id="quick-demo-close" type="button">Got it</button></div>
           <div class="target-controls" role="group" aria-label="Spaces A and B"><button id="target-a" data-target="0" aria-pressed="false">A · Top tip</button><button id="target-b" data-target="67" aria-pressed="false">B · Bottom left</button></div>
           <div class="selection sr-only"><h3 id="selection-title">Choose A or B</h3><p id="selection-content" class="secondary">Only A and B can be filled in.</p></div>
           <div class="mode-controls" role="group" aria-label="Entry mode"><button id="mode-numbers" data-mode="numbers" aria-pressed="true">Numbers</button><button id="mode-notes" data-mode="notes" aria-pressed="false">Pencil marks</button></div>
           <p id="entry-help" class="secondary" role="status" aria-live="polite" hidden></p>
           <div class="keypad" role="group" aria-label="Number entry"><button data-digit="1" disabled>1</button><button data-digit="2" disabled>2</button><button data-digit="3" disabled>3</button><button data-digit="4" disabled>4</button><button data-digit="5" disabled>5</button><button data-digit="6" disabled>6</button><button data-digit="7" disabled>7</button><button data-digit="8" disabled>8</button><button data-digit="9" disabled>9</button><button id="erase" disabled>Erase</button></div>
           <div class="edit-actions quick-play-tools"><button id="undo" disabled>Undo</button><button id="quick-help-toggle" type="button" aria-expanded="false" aria-controls="hint-details">Hint</button></div>
-          <details id="hint-details" hidden><summary>Free hints</summary><p class="secondary">Start with a nudge or keep going to see the answer. To earn a no-hints achievement, finish this game without using a hint.</p><div id="hints"></div><button id="hint" disabled>Choose A or B for a hint</button><p id="assistance" class="secondary">No hints requested.</p><button id="quick-help-return" type="button">Back to play</button></details>
+          <div id="quick-hint-editor-slot"><details id="hint-details" hidden><summary>Hints for this tile</summary><div id="hints"></div><button id="hint" disabled>Choose A or B for a hint</button><p id="assistance" class="secondary">No hints requested.</p><button id="quick-help-return" type="button">Back to play</button></details></div>
           <p id="board-conflict" class="board-conflict" aria-hidden="true" hidden>This number conflicts with another number. You can change it.</p>
           <div id="quick-related"></div>
           <details class="keyboard-help"><summary>Keyboard shortcuts</summary><p>Tab to A or B and press Enter or Space to choose it. Use 1–9 to enter numbers, N to switch mode, Delete to erase, and ⌘/Ctrl-Z to undo.</p></details>
@@ -58,7 +60,7 @@
       <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
     </section>
     <section class="board-help" aria-label="Puzzle help">
-        <details><summary>How to read the board</summary><p>Choose A or B above the puzzle. A solid outline marks its region. Some hints add dashed outlines; the final explanation circles clues. Enlarge the board or use the text list for a closer look.</p></details>
+        <details><summary>How to read the board</summary><p>Tap A or B on the board or use the larger buttons beside the keypad. A solid outline marks the selected region. A dashed hint outline or a diamond points to places to check. The final explanation circles the clues that rule out alternatives.</p></details>
         <details><summary>The four rules</summary><div id="quick-rules-guide"><p>Each large triangle, each outer side, and each leg of the inner triangle contains 1–9 once. Matching numbers cannot touch at an edge or corner.</p></div><a class="practice-rules-link" data-open-practice href="./index.html#practice" target="_blank" rel="noopener">Try the guided lesson</a> <button type="button" class="guide-return" id="quick-guide-return">Return to puzzle</button></details>
         <details id="cell-details"><summary>Read all 81 cells as text</summary><div class="table-scroll" tabindex="0" aria-label="Current board cell list"><table><thead><tr><th>Location</th><th>Content</th><th>Region</th></tr></thead><tbody id="cell-list"></tbody></table></div></details>
     </section>
