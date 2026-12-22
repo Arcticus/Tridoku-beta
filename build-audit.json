@@ -184,6 +184,7 @@
     "ui/related-tiles.css",
     "ui/related-tiles.ts",
     "ui/reliability-views.ts",
+    "ui/rule-icon.ts",
     "ui/rules-guide.ts",
     "ui/storage/indexeddb.ts",
     "ui/storage/journal-recovery.ts",
