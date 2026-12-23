@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "kind": "tridoku-local-beta-bundle",
-  "bundleId": "15b243bff23719adbd67d49f1af735f727ad23adc0c54cf2b971c62adc4162d8",
+  "bundleId": "fbf5ffa6d4af07a44bbea5d631d0f3bf6e72ee2af4152e3b07c6b85677ace046",
   "entry": "app/index.html",
   "files": [
     {
@@ -12,7 +12,7 @@
     {
       "path": "app/index.html",
       "bytes": 9825,
-      "sha256": "f008079eb5ba93cfa0b7987169e7f049ababc84740701a3e56789f8f7d1d56be"
+      "sha256": "40d6112a8d47b190d11133c9fc0e81e899901ac60b7f275a9d4975f2779a5744"
     },
     {
       "path": "app/quick.html",
@@ -45,14 +45,14 @@
       "sha256": "a5d5a18956542f5a8ef6581a26b1789ed18f1aa7867b2c2138f3e38d96f083e9"
     },
     {
-      "path": "assets/home-ByHSOqUe.js",
-      "bytes": 40279,
-      "sha256": "6b6379b122fe6e1f5cd7cfb28e9dd7c3c9da15f59f55bb4e5b98a560ed3a33bf"
+      "path": "assets/home-5IuWcVKZ.css",
+      "bytes": 56766,
+      "sha256": "89f3a49590fdadee278386f025907c396cca498ac7d13baf580e95802a369909"
     },
     {
-      "path": "assets/home-n0N_-ua-.css",
-      "bytes": 56697,
-      "sha256": "443daed021910f976eab9160813cf60f203f1a349fe5a646d904bcadb6f2b129"
+      "path": "assets/home-B5707FL7.js",
+      "bytes": 40279,
+      "sha256": "6b6379b122fe6e1f5cd7cfb28e9dd7c3c9da15f59f55bb4e5b98a560ed3a33bf"
     },
     {
       "path": "assets/quick-BRQ8a5oR.css",
