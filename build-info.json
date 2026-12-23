@@ -1,38 +1,38 @@
 {
   "schema": 1,
   "kind": "tridoku-local-beta-bundle",
-  "bundleId": "23d192785d13c4a10988a2efa298fcb646967499043e9a2b21165938f0f61f0a",
+  "bundleId": "35dc69e6ad411532c431cd8575061f02e76962328cb4756e3cebd7bb64d523e9",
   "entry": "app/index.html",
   "files": [
     {
       "path": "app/classic.html",
       "bytes": 1203,
-      "sha256": "757741edc66f3b92713c74b0a2ca002ac896d7f7e9c0b256fa6bcc2ac89389ac"
+      "sha256": "775cb56de74fa5fe5cba325c91c553ffc252dd944bfd96d7e09321744c9c2457"
     },
     {
       "path": "app/index.html",
       "bytes": 10985,
-      "sha256": "4ee33cfc137e91da56c929205c94fddd85355ad1de64823ce77ef43c19b87aaa"
+      "sha256": "9a35430a244a63bbecb90df3a48882697adf835f94b2b631704074ec70efe416"
     },
     {
       "path": "app/quick.html",
       "bytes": 10923,
-      "sha256": "d6be9208a83707a02b6426e38fbc6f7036f1f84a12502fad73a6e463fc16fdfe"
+      "sha256": "c3f61d9f0537f2ae24120beb8722994cefc8a9759c3fafa94c11c01d1f37f1e5"
     },
     {
-      "path": "assets/board-C39Ggjl5.js",
-      "bytes": 3145,
-      "sha256": "1ccd93e38ee8c9cae20d8b06c61927c9fa93ad4c583e8f3d71565994980db50c"
+      "path": "assets/board--vNhucel.js",
+      "bytes": 3160,
+      "sha256": "8cde853c0718d9a413f3918743ba799f1d227a8ce2b13a4b12973669402518aa"
     },
     {
-      "path": "assets/classic-B3wFV_Lr.css",
-      "bytes": 33036,
-      "sha256": "b60c0bc87f26000af1862e75859459c660d908462b120edcbe5fe2c23d932d8b"
+      "path": "assets/classic-BoBKyxde.js",
+      "bytes": 73734,
+      "sha256": "b9504cd35c9eb3fffc94a806f26b0284c6201de805804b5c1bb7a626b9b09fdd"
     },
     {
-      "path": "assets/classic-CN_Qe3-0.js",
-      "bytes": 73717,
-      "sha256": "1acb1abfde97e0d59b89fc2706527c4574293872cae19f1878efc2c586ee664e"
+      "path": "assets/classic-DypLj7gg.css",
+      "bytes": 33888,
+      "sha256": "440992cc918c0bb5d9360db7e464f518526f730c09def885fd319aab47b7f8fc"
     },
     {
       "path": "assets/daily-view-BU82dMeJ.css",
@@ -40,9 +40,9 @@
       "sha256": "2b89615926ebb78705df4b061fee20f034aadcc12d6eb09015320d6b0e36d534"
     },
     {
-      "path": "assets/daily-view-I0q-Iiqb.js",
-      "bytes": 567428,
-      "sha256": "dd611bd01616ab86d1e95fefe1f422113df58533626167dd03cefed821571722"
+      "path": "assets/daily-view-D_gVdKSv.js",
+      "bytes": 567430,
+      "sha256": "0da24bd992508f052834773259411270596a555498137fb9ad2c67b323ca8db9"
     },
     {
       "path": "assets/home-BSVf1776.css",
@@ -50,14 +50,9 @@
       "sha256": "4cb9d5978652fb72d21cc64aae419e7987ff7e9c2e2a712bb85f02495a07c66a"
     },
     {
-      "path": "assets/home-BluNI_gR.js",
+      "path": "assets/home-ny0MusKH.js",
       "bytes": 41491,
-      "sha256": "1c34665e5f8bdd3cb08019ddde1b3945b4a3d18186818e91b2e418bf46bc9543"
-    },
-    {
-      "path": "assets/quick-Ba9e2n4r.js",
-      "bytes": 51182,
-      "sha256": "53081ac4f15981a7511230da4e337fc4239d7a64842a1e204e514131349c1088"
+      "sha256": "42030a9a9ceca8e74023058f4e732d54ad65d9e5b6a8dc7e3e8089ca5714781a"
     },
     {
       "path": "assets/quick-BoAe82gg.css",
@@ -65,9 +60,14 @@
       "sha256": "ea0936c7b850a9cf399dd4748b6b27c672810f643fdc98084179c611d8419499"
     },
     {
-      "path": "assets/read-track-save-CyaXs8XI.js",
+      "path": "assets/quick-KnUmAbcv.js",
+      "bytes": 51182,
+      "sha256": "ea69e37d368940e7b4380c287a1d8de492c67e3e9a54c7ba87f0872215f5b5f4"
+    },
+    {
+      "path": "assets/read-track-save-_lqZFBhw.js",
       "bytes": 6308,
-      "sha256": "ff583b7f2f0c6bd46bbdb0e79db34415bc6a7ca73718698c0e7edc09245df0c0"
+      "sha256": "d67c9148372a950ba1773482da5e654b18adcd4aa0e925f59b0ca8131eb0fd64"
     },
     {
       "path": "assets/track-bridge-CuP_kLrH.css",
@@ -75,9 +75,9 @@
       "sha256": "2f2c8b9e3f83bf4939f334c12b79a142eb2267cb2683d325997cfe68e3eb5cef"
     },
     {
-      "path": "assets/track-bridge-DU2zpAlg.js",
+      "path": "assets/track-bridge-DnXEUo2T.js",
       "bytes": 18351,
-      "sha256": "22f1ae041354df046c8368e55b1908ea28dcf8e55e93d29f2a42ec7a98074df1"
+      "sha256": "0381d6ff5bac63136db3f3f16866509a28674e5393b5a9b2ea2501d97bb0e958"
     },
     {
       "path": "build-audit.json",
