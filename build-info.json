@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "kind": "tridoku-local-beta-bundle",
-  "bundleId": "de7ef688d3798525aa49fb67177d7696d40af815884d38cc44477915a1c9f5a3",
+  "bundleId": "d25e61a3a000adc90e2f78765a2adc245689ecbf45426190383b0e6bd96b1701",
   "entry": "app/index.html",
   "files": [
     {
       "path": "app/classic.html",
       "bytes": 2322,
-      "sha256": "34911d7e2c5a122e68bce1db9baefa829c3ec4382f3d01153942d502c75ea701"
+      "sha256": "989b58fbd9ba4557d072c34b666d25ca349f763ab7fb405139840da607702dae"
     },
     {
       "path": "app/index.html",
-      "bytes": 9728,
-      "sha256": "2a79ea47072c7efb89af77a75ac8671ed3d7b50146494065c2b1f4203b7d38d1"
+      "bytes": 9825,
+      "sha256": "b2c2a2d20e7a74b227a95a0ac1a5fcd65b395227f431c6f838424e726152985b"
     },
     {
       "path": "app/quick.html",
       "bytes": 11307,
-      "sha256": "e8c7c5a2ba8c5405c0f67e0b1adf8d8203380c2318ddf1a9aa93261f907f500e"
+      "sha256": "f80be1a7b0f9f02eeab107cb44e46deb97d7998bd6159e112e006f11d6b17a81"
     },
     {
       "path": "assets/board-BW3Cjtx7.js",
@@ -25,14 +25,14 @@
       "sha256": "5b0fde546308adb5bbb13a364f70ed1fcf8bda91a0079e22de88774dc459bf4a"
     },
     {
-      "path": "assets/classic-B1rFfWW3.js",
-      "bytes": 75058,
-      "sha256": "19382c34acde86929f6223db9f2802b45bfca4a711b6de2b6f275befb0cf410b"
-    },
-    {
       "path": "assets/classic-CGSoyGAz.css",
       "bytes": 33998,
       "sha256": "674d60a3fdaef65ac8bd656efbe0148e842161126e3578e1a0b3c7388e77e1b9"
+    },
+    {
+      "path": "assets/classic-Pvucvdks.js",
+      "bytes": 75058,
+      "sha256": "b5239446622e8d95fbf96466b93c5bdb670eaf0aecbba5f5c24f94de4cc5cc7c"
     },
     {
       "path": "assets/daily-view-BB6dsCgy.js",
@@ -45,14 +45,19 @@
       "sha256": "2b89615926ebb78705df4b061fee20f034aadcc12d6eb09015320d6b0e36d534"
     },
     {
-      "path": "assets/home-B9110v6E.css",
-      "bytes": 56889,
-      "sha256": "40dc7b27d869fe098146a6e9805b28a2cc2266bf75192976b15c4fe0eeb07eee"
-    },
-    {
-      "path": "assets/home-CS4HQ8CQ.js",
+      "path": "assets/home-ChbvqDwR.js",
       "bytes": 40279,
       "sha256": "567cf77c99909666526b9ec05120dc55e58096dd561c6d250af615a80c2b91d8"
+    },
+    {
+      "path": "assets/home-ICqWsCia.css",
+      "bytes": 56268,
+      "sha256": "8b61592f5031ea344daa627eafcc0b833dbac037c197ef0762820f46b1618156"
+    },
+    {
+      "path": "assets/quick-5tdDOZn8.js",
+      "bytes": 50362,
+      "sha256": "7bce6b0136d813b8c021585177a4198916be515dfe204c59d8b31d3b7464d0f4"
     },
     {
       "path": "assets/quick-BRQ8a5oR.css",
@@ -60,24 +65,19 @@
       "sha256": "477eb9d3062967e5d4cf17fd72585adc952b5a72f7903e21c0a5fe44750c13c3"
     },
     {
-      "path": "assets/quick-Cn_TcHqQ.js",
-      "bytes": 50362,
-      "sha256": "fe6bcb6f6bd86d6c8e1ad6723cf3436b38dce55fc4f4a4826b3c9689d162fa0d"
-    },
-    {
       "path": "assets/read-track-save-DcyqorYj.js",
       "bytes": 1274,
       "sha256": "747d39fe93068782c8cf936bcbd58f09b624da496e34ea006d65a1d7cb3be796"
     },
     {
-      "path": "assets/track-bridge-CPRhlxkh.js",
+      "path": "assets/track-bridge-BdnK1Bcv.js",
       "bytes": 18024,
       "sha256": "a5d04fd4d4f8979bfe8ba3049182a4ee21ad5cdc9a041d7200b1ba55416e4c33"
     },
     {
-      "path": "assets/track-bridge-p_F3Cy5c.css",
-      "bytes": 10076,
-      "sha256": "68130306a9adbcce2302beb27f10b151a59ac97e29ec2bda62080180bbe39080"
+      "path": "assets/track-bridge-DO0d_n6a.css",
+      "bytes": 10289,
+      "sha256": "4bcbeed62ee1f655ffd54e5ef005901ed69eb1fc237ccc556fd944f35bc61401"
     },
     {
       "path": "brand/heritage-v1-apple-touch-icon.png",
@@ -88,16 +88,6 @@
       "path": "brand/heritage-v1-favicon.svg",
       "bytes": 713,
       "sha256": "564b1dee8d3660287c51d01b73937d320da3f85a54c9e69ff5a6ca3552a1a29c"
-    },
-    {
-      "path": "brand/heritage-v1-pyramid-dark.svg",
-      "bytes": 6375,
-      "sha256": "c0e171fe8597c489b0cb69af08996938b69bb3f76a2d3b395445a0d836a4f845"
-    },
-    {
-      "path": "brand/heritage-v1-pyramid-light.svg",
-      "bytes": 6375,
-      "sha256": "07d482ff1b28286e403eebdc78dd0bad7b654200fd89caf668f6fc8520d606d3"
     },
     {
       "path": "brand/heritage-v1-share-card-dark.png",
@@ -118,6 +108,16 @@
       "path": "brand/heritage-v1-wordmark-light.svg",
       "bytes": 3808,
       "sha256": "5009de53b51b82be0df17b13d3a586745cf4b86930ce1c8ece912cb4248add20"
+    },
+    {
+      "path": "brand/heritage-v2-pyramid-dark.svg",
+      "bytes": 4317,
+      "sha256": "2995b5dee471f92637066006e6d7436c26d2969136fe7ff5342cd2535ed44bf2"
+    },
+    {
+      "path": "brand/heritage-v2-pyramid-light.svg",
+      "bytes": 4318,
+      "sha256": "dc8af352300377afacd5c401003d50402938bb873be5f4d48a5ee15b92676c90"
     },
     {
       "path": "build-audit.json",
