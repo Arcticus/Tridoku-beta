@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="data:,">
-  <title>Tridoku · Quick Solve</title>  <script type="module" crossorigin src="../assets/quick-bSIifzt4.js"></script>
-  <link rel="modulepreload" crossorigin href="../assets/daily-view-Dhgvb9VR.js">
-  <link rel="modulepreload" crossorigin href="../assets/read-track-save-BLzt05aV.js">
-  <link rel="modulepreload" crossorigin href="../assets/track-bridge-BTQBHo4D.js">
+  <title>Tridoku · Quick Solve</title>  <script type="module" crossorigin src="../assets/quick-4JN3RIMb.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/daily-view-6229QkaY.js">
+  <link rel="modulepreload" crossorigin href="../assets/read-track-save-DOPS-rUp.js">
+  <link rel="modulepreload" crossorigin href="../assets/track-bridge-BJBAfW_9.js">
   <link rel="stylesheet" crossorigin href="../assets/daily-view-BU82dMeJ.css">
   <link rel="stylesheet" crossorigin href="../assets/track-bridge-CuP_kLrH.css">
-  <link rel="stylesheet" crossorigin href="../assets/quick-BoAe82gg.css">
+  <link rel="stylesheet" crossorigin href="../assets/quick-D17jPwqf.css">
 </head>
 <body class="quick-v2">
   <a class="skip" id="skip-targets" href="#target-a" hidden>Skip to target choices</a>
@@ -27,7 +27,7 @@
     <section id="save-panel" class="save-panel" aria-label="Quick save status"><div><p class="eyebrow" id="save-scope">Quick local save</p><strong id="save-status">Opening Quick save…</strong><p id="save-message"></p><p id="save-advice" hidden>Your latest progress is not saved yet. Keep this tab open while you review or retry.</p></div><div class="save-actions"><button id="save-stop" hidden>Request stop of pending save</button><button id="save-retry" hidden>Retry saving</button><button id="save-reconnect" hidden>Reopen connection</button></div><p id="save-feedback" class="sr-only" role="status" aria-live="polite"></p></section>
     <section id="recovery-panel" class="recovery-panel" aria-labelledby="recovery-heading" hidden><h2 id="recovery-heading">Review Quick save</h2><p>Choose a version to preview. Your original saves will be kept, and your Classic game will stay unchanged.</p><div id="recovery-choices"></div><p id="recovery-preview" role="status"></p><button id="recovery-use" disabled>Preserve originals and use this version</button></section>
     <section class="review-grid" id="game-surface" aria-label="Quick challenge" hidden>
-      <section id="state-panel" class="state-panel" aria-labelledby="state-heading" hidden><p id="state-eyebrow" class="eyebrow"></p><h2 id="state-heading" tabindex="-1"></h2><p id="state-description"></p><p id="result-assistance" class="secondary"></p><div class="session-actions"><button id="resume">Resume challenge</button><button id="replay">Restart this puzzle</button><button id="quick-new-paused" data-choose-quick type="button" hidden>New puzzle</button><a class="regular-puzzles-link" data-quick-regular href="./index.html#home" target="_blank" rel="noopener" aria-label="Play another puzzle (opens in a new tab)" hidden>Play another puzzle</a><button id="library-next" type="button" hidden>Next challenge</button><button id="result-done">Done for now</button></div></section>
+      <section id="state-panel" class="state-panel" aria-labelledby="state-heading" hidden><p id="state-eyebrow" class="eyebrow"></p><h2 id="state-heading" tabindex="-1"></h2><p id="state-description"></p><p id="result-assistance" class="secondary"></p><div class="session-actions"><button id="resume">Resume puzzle</button><button id="replay">Restart this puzzle</button><button id="quick-new-paused" data-choose-quick type="button" hidden>New puzzle</button><a class="regular-puzzles-link" data-quick-regular href="./index.html#home" target="_blank" rel="noopener" aria-label="Play another puzzle (opens in a new tab)" hidden>Play another puzzle</a><button id="library-next" type="button" hidden>Next challenge</button><button id="result-done">Done for now</button></div></section>
       <section class="board-panel" aria-labelledby="context-heading">
         <div class="panel-heading quick-board-heading"><div><h2 id="context-heading">Find A and B</h2><p id="quick-start" class="quick-start" hidden>Tap A or B to start.</p></div><div class="quick-board-tools"><button id="quick-demo" class="quick-rules-jump" type="button" aria-expanded="false" aria-controls="quick-rule-demo" hidden>First move</button><button type="button" id="quick-rules-jump" class="quick-rules-jump">Rules</button><button id="zoom" data-enlarged="false">Enlarge board</button></div></div>
         <div id="board-rest" class="board-rest" hidden>Challenge paused. Your in-tab progress is retained.</div>
@@ -52,20 +52,23 @@
           <div id="quick-hint-editor-slot"><details id="hint-details" hidden><summary>Hints for this tile</summary><div id="hints"></div><button id="hint" disabled>Choose A or B for a hint</button><p id="assistance" class="secondary">No hints requested.</p><button id="quick-help-return" type="button">Back to play</button></details></div>
           <p id="board-conflict" class="board-conflict" aria-hidden="true" hidden>This number conflicts with another number. You can change it.</p>
           <div id="quick-related"></div>
-          <details class="keyboard-help"><summary>Keyboard shortcuts</summary><p>Tab to A or B and press Enter or Space to choose it. Use 1–9 to enter numbers, N to switch mode, Delete to erase, and ⌘/Ctrl-Z to undo.</p></details>
-          <details id="conflict-feedback-options"><summary>Rule warnings</summary><p>This applies to Classic and Quick Solve in this browser. If you hide warnings, you can still ask for hints, and the game will still tell you when you’ve solved the puzzle.</p><fieldset><legend>Show rule warnings as you play?</legend><div class="feedback-choice-buttons"><button type="button" data-feedback-choice="show" aria-pressed="true">Show warnings</button><button type="button" data-feedback-choice="hide" aria-pressed="false">Hide warnings</button></div></fieldset><p data-feedback-status role="status" aria-live="polite"></p><button type="button" data-feedback-retry hidden>Try saving this choice again</button></details>
           <div id="conflicts" class="conflict-message" hidden></div>
           <p id="incomplete" class="incomplete" hidden>A and B are filled, but the numbers don’t both fit. Check the clues or try a hint.</p>
         </div>
       </section>
       <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
     </section>
-    <section class="board-help" aria-label="Puzzle help">
+    <section class="board-help" aria-labelledby="quick-puzzle-tools">
+        <h2 id="quick-puzzle-tools">Puzzle tools</h2>
         <details><summary>How to read the board</summary><p>Tap A or B on the board or use the larger buttons beside the keypad. A solid outline marks the selected region. A dashed hint outline or a diamond points to places to check. The final explanation circles the clues that rule out alternatives.</p></details>
         <details><summary>The four rules</summary><div id="quick-rules-guide"><p>Each large triangle, each outer side, and each leg of the inner triangle contains 1–9 once. Matching numbers cannot touch at an edge or corner.</p></div><a class="practice-rules-link" data-open-practice href="./index.html#practice" target="_blank" rel="noopener">Try the guided lesson</a> <button type="button" class="guide-return" id="quick-guide-return">Return to puzzle</button></details>
         <details id="cell-details"><summary>Read all 81 cells as text</summary><div class="table-scroll" tabindex="0" aria-label="Current board cell list"><table><thead><tr><th>Location</th><th>Content</th><th>Region</th></tr></thead><tbody id="cell-list"></tbody></table></div></details>
+        <details class="keyboard-help"><summary>Keyboard shortcuts</summary><p>Tab to A or B and press Enter or Space to choose it. Use 1–9 to enter numbers, N to switch mode, Delete to erase, and ⌘/Ctrl-Z to undo.</p></details>
+        <details id="conflict-feedback-options"><summary>Rule warnings</summary><p>This applies to Classic and Quick Solve in this browser. If you hide warnings, you can still ask for hints, and the game will still tell you when you’ve solved the puzzle.</p><fieldset><legend>Show rule warnings as you play?</legend><div class="feedback-choice-buttons"><button type="button" data-feedback-choice="show" aria-pressed="true">Show warnings</button><button type="button" data-feedback-choice="hide" aria-pressed="false">Hide warnings</button></div></fieldset><p data-feedback-status role="status" aria-live="polite"></p><button type="button" data-feedback-retry hidden>Try saving this choice again</button></details>
+        <details id="quick-library-slot" class="quick-library" hidden></details>
+        <details id="appearance-controls" class="appearance-controls" hidden></details>
+        <details><summary>About this puzzle</summary><p>Beta puzzles and hints may change. Your progress stays in this browser. The filled count shows entries, not whether they are correct.</p><details><summary>Puzzle details</summary><p id="challenge-provenance"></p></details></details>
     </section>
-    <footer><div id="quick-library-slot"></div><div id="appearance-controls"></div><details><summary>About this puzzle</summary><p>Beta puzzles and hints may change. Your progress stays in this browser. The filled count shows entries, not whether they are correct.</p><details><summary>Puzzle details</summary><p id="challenge-provenance"></p></details></details></footer>
   </main>
   <dialog id="restart-dialog" aria-labelledby="restart-title"><h2 id="restart-title">Start this challenge again?</h2><p>Your current attempt is preserved before a new one starts. The new attempt begins with empty entries, pencil marks, Undo and hints. Classic is unaffected.</p><p id="restart-save-message" role="status"></p><button id="restart-save-stop" hidden>Request stop of pending save</button><div class="session-actions"><button id="cancel-restart" autofocus>Keep this attempt</button><button id="confirm-restart">Start again</button></div></dialog>
 </body>
