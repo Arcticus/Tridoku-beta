@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "kind": "tridoku-local-beta-bundle",
-  "bundleId": "a48574e89ca5ba09ef1bcb434b776bfef31a29b0e104e814743460da63ab7a18",
+  "bundleId": "becf847d5e162b3309c6579f6393a89da7973f60ad3aa50db37f29cc71f3b4c5",
   "entry": "app/index.html",
   "files": [
     {
       "path": "app/classic.html",
       "bytes": 1203,
-      "sha256": "f4afdea2c276facb72b6b7f84ce537ad311ef36f21e3ce8f268fa24f1b94e4d4"
+      "sha256": "0383329955fb7c008b4dd4cf0e9c330d017652fcb1fd286b6ddf6a849ec478a0"
     },
     {
       "path": "app/index.html",
       "bytes": 10985,
-      "sha256": "be369c75520005a63de51edc11b19f2df5073dc001e211cf52d25bee6f5cb807"
+      "sha256": "0f996555b6700f8ed0948c132639e38eea648fe42ce302786b1e5e94e9f7b3e6"
     },
     {
       "path": "app/quick.html",
-      "bytes": 10923,
-      "sha256": "b297c5874bc8ccd35b9da0e6ff56bc1edd8fd58a8342a00c10a5e57b031aaa24"
+      "bytes": 10931,
+      "sha256": "634fc655a9121c4cfc5400fc98ac156a3abc310d874c2c3ccf25e5edd4967e0a"
     },
     {
       "path": "assets/board-C1GtCCCp.js",
@@ -25,14 +25,14 @@
       "sha256": "200dbe6f384995e3bdf5340515764bec1f78c8c521b5eec76882f09bff37c978"
     },
     {
-      "path": "assets/classic-BEe09sFQ.js",
-      "bytes": 74878,
-      "sha256": "39cc1ccd3711a70f74d52c0a1fe87052ab6a4fee2798e7c91d04d6931b15e30f"
-    },
-    {
       "path": "assets/classic-CGSoyGAz.css",
       "bytes": 33998,
       "sha256": "674d60a3fdaef65ac8bd656efbe0148e842161126e3578e1a0b3c7388e77e1b9"
+    },
+    {
+      "path": "assets/classic-CtQ8Ccmn.js",
+      "bytes": 74886,
+      "sha256": "6fc03cf27e3b41d742ab230b44d2a3693454519275b7451f71931637c290858c"
     },
     {
       "path": "assets/daily-view-BU82dMeJ.css",
@@ -50,9 +50,9 @@
       "sha256": "4cb9d5978652fb72d21cc64aae419e7987ff7e9c2e2a712bb85f02495a07c66a"
     },
     {
-      "path": "assets/home-XMMzzNcr.js",
-      "bytes": 41255,
-      "sha256": "97f876507a0c145872b67cf6be1b5508a9a911038921b7e6949d9689ddecf02b"
+      "path": "assets/home-D4mKLJw-.js",
+      "bytes": 41261,
+      "sha256": "e947251b6b33c41dcc2f8a438375cff2ffc0540950e44611cb2f779c130d1422"
     },
     {
       "path": "assets/quick-BoAe82gg.css",
