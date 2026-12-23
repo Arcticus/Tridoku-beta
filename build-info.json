@@ -1,38 +1,38 @@
 {
   "schema": 1,
   "kind": "tridoku-local-beta-bundle",
-  "bundleId": "35dc69e6ad411532c431cd8575061f02e76962328cb4756e3cebd7bb64d523e9",
+  "bundleId": "a48574e89ca5ba09ef1bcb434b776bfef31a29b0e104e814743460da63ab7a18",
   "entry": "app/index.html",
   "files": [
     {
       "path": "app/classic.html",
       "bytes": 1203,
-      "sha256": "775cb56de74fa5fe5cba325c91c553ffc252dd944bfd96d7e09321744c9c2457"
+      "sha256": "f4afdea2c276facb72b6b7f84ce537ad311ef36f21e3ce8f268fa24f1b94e4d4"
     },
     {
       "path": "app/index.html",
       "bytes": 10985,
-      "sha256": "9a35430a244a63bbecb90df3a48882697adf835f94b2b631704074ec70efe416"
+      "sha256": "be369c75520005a63de51edc11b19f2df5073dc001e211cf52d25bee6f5cb807"
     },
     {
       "path": "app/quick.html",
       "bytes": 10923,
-      "sha256": "c3f61d9f0537f2ae24120beb8722994cefc8a9759c3fafa94c11c01d1f37f1e5"
+      "sha256": "b297c5874bc8ccd35b9da0e6ff56bc1edd8fd58a8342a00c10a5e57b031aaa24"
     },
     {
-      "path": "assets/board--vNhucel.js",
+      "path": "assets/board-C1GtCCCp.js",
       "bytes": 3160,
-      "sha256": "8cde853c0718d9a413f3918743ba799f1d227a8ce2b13a4b12973669402518aa"
+      "sha256": "200dbe6f384995e3bdf5340515764bec1f78c8c521b5eec76882f09bff37c978"
     },
     {
-      "path": "assets/classic-BoBKyxde.js",
-      "bytes": 73734,
-      "sha256": "b9504cd35c9eb3fffc94a806f26b0284c6201de805804b5c1bb7a626b9b09fdd"
+      "path": "assets/classic-BEe09sFQ.js",
+      "bytes": 74878,
+      "sha256": "39cc1ccd3711a70f74d52c0a1fe87052ab6a4fee2798e7c91d04d6931b15e30f"
     },
     {
-      "path": "assets/classic-DypLj7gg.css",
-      "bytes": 33888,
-      "sha256": "440992cc918c0bb5d9360db7e464f518526f730c09def885fd319aab47b7f8fc"
+      "path": "assets/classic-CGSoyGAz.css",
+      "bytes": 33998,
+      "sha256": "674d60a3fdaef65ac8bd656efbe0148e842161126e3578e1a0b3c7388e77e1b9"
     },
     {
       "path": "assets/daily-view-BU82dMeJ.css",
@@ -40,9 +40,9 @@
       "sha256": "2b89615926ebb78705df4b061fee20f034aadcc12d6eb09015320d6b0e36d534"
     },
     {
-      "path": "assets/daily-view-D_gVdKSv.js",
-      "bytes": 567430,
-      "sha256": "0da24bd992508f052834773259411270596a555498137fb9ad2c67b323ca8db9"
+      "path": "assets/daily-view-Dhgvb9VR.js",
+      "bytes": 572680,
+      "sha256": "a3dec3acf2658191d867b49e49240c161570ba5ef7fd1536911942d027ea0056"
     },
     {
       "path": "assets/home-BSVf1776.css",
@@ -50,9 +50,9 @@
       "sha256": "4cb9d5978652fb72d21cc64aae419e7987ff7e9c2e2a712bb85f02495a07c66a"
     },
     {
-      "path": "assets/home-ny0MusKH.js",
-      "bytes": 41491,
-      "sha256": "42030a9a9ceca8e74023058f4e732d54ad65d9e5b6a8dc7e3e8089ca5714781a"
+      "path": "assets/home-XMMzzNcr.js",
+      "bytes": 41255,
+      "sha256": "97f876507a0c145872b67cf6be1b5508a9a911038921b7e6949d9689ddecf02b"
     },
     {
       "path": "assets/quick-BoAe82gg.css",
@@ -60,24 +60,24 @@
       "sha256": "ea0936c7b850a9cf399dd4748b6b27c672810f643fdc98084179c611d8419499"
     },
     {
-      "path": "assets/quick-KnUmAbcv.js",
-      "bytes": 51182,
-      "sha256": "ea69e37d368940e7b4380c287a1d8de492c67e3e9a54c7ba87f0872215f5b5f4"
+      "path": "assets/quick-bSIifzt4.js",
+      "bytes": 51187,
+      "sha256": "a176b2c72d32b813aab3ac44328dacc9f809632d6e85b2746cae7a64a72da7ca"
     },
     {
-      "path": "assets/read-track-save-_lqZFBhw.js",
-      "bytes": 6308,
-      "sha256": "d67c9148372a950ba1773482da5e654b18adcd4aa0e925f59b0ca8131eb0fd64"
+      "path": "assets/read-track-save-BLzt05aV.js",
+      "bytes": 1274,
+      "sha256": "1f8af869098984adb961190351c840c5ef5910a65031f8c1c8c81996571f21e7"
+    },
+    {
+      "path": "assets/track-bridge-BTQBHo4D.js",
+      "bytes": 18027,
+      "sha256": "aad66a13ca0634bfde60585b91b1fe8959e97b0cd60052fbb28fb88cee0d1298"
     },
     {
       "path": "assets/track-bridge-CuP_kLrH.css",
       "bytes": 6091,
       "sha256": "2f2c8b9e3f83bf4939f334c12b79a142eb2267cb2683d325997cfe68e3eb5cef"
-    },
-    {
-      "path": "assets/track-bridge-DnXEUo2T.js",
-      "bytes": 18351,
-      "sha256": "0381d6ff5bac63136db3f3f16866509a28674e5393b5a9b2ea2501d97bb0e958"
     },
     {
       "path": "build-audit.json",
