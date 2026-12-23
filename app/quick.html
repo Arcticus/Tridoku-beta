@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="data:,">
-  <title>Tridoku · Quick Solve</title>  <script type="module" crossorigin src="../assets/quick-NMykgksD.js"></script>
+  <title>Tridoku · Quick Solve</title>  <script type="module" crossorigin src="../assets/quick-BMFLjuf5.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/daily-view-I0q-Iiqb.js">
   <link rel="modulepreload" crossorigin href="../assets/read-track-save-CyaXs8XI.js">
-  <link rel="modulepreload" crossorigin href="../assets/track-bridge-D9OjdEzC.js">
+  <link rel="modulepreload" crossorigin href="../assets/track-bridge-DU2zpAlg.js">
   <link rel="stylesheet" crossorigin href="../assets/daily-view-BU82dMeJ.css">
   <link rel="stylesheet" crossorigin href="../assets/track-bridge-CuP_kLrH.css">
-  <link rel="stylesheet" crossorigin href="../assets/quick-DGDnGS6R.css">
+  <link rel="stylesheet" crossorigin href="../assets/quick-BGVss24s.css">
 </head>
 <body class="quick-v2">
   <a class="skip" id="skip-targets" href="#target-a" hidden>Skip to target choices</a>
@@ -29,7 +29,7 @@
     <section class="review-grid" id="game-surface" aria-label="Quick challenge" hidden>
       <section id="state-panel" class="state-panel" aria-labelledby="state-heading" hidden><p id="state-eyebrow" class="eyebrow"></p><h2 id="state-heading" tabindex="-1"></h2><p id="state-description"></p><p id="result-assistance" class="secondary"></p><div class="session-actions"><button id="resume">Resume challenge</button><button id="replay">Restart this puzzle</button><button id="quick-new-paused" data-choose-quick type="button" hidden>New puzzle</button><a class="regular-puzzles-link" data-quick-regular href="./index.html#home" target="_blank" rel="noopener" aria-label="Regular puzzles (opens in a new tab)" hidden>Regular puzzles</a><button id="library-next" type="button" hidden>Next challenge</button><button id="result-done">Done for now</button></div></section>
       <section class="board-panel" aria-labelledby="context-heading">
-        <div class="panel-heading quick-board-heading"><div><h2 id="context-heading">Find A and B</h2><p id="quick-start" class="quick-start" hidden>Tap A or B to start.</p></div><div class="quick-board-tools"><button id="quick-demo" class="quick-rules-jump" type="button" aria-expanded="false" aria-controls="quick-rule-demo" hidden>Rule demo</button><button type="button" id="quick-rules-jump" class="quick-rules-jump">Rules</button><button id="zoom" data-enlarged="false">Enlarge board</button></div></div>
+        <div class="panel-heading quick-board-heading"><div><h2 id="context-heading">Find A and B</h2><p id="quick-start" class="quick-start" hidden>Tap A or B to start.</p></div><div class="quick-board-tools"><button id="quick-demo" class="quick-rules-jump" type="button" aria-expanded="false" aria-controls="quick-rule-demo" hidden>First move</button><button type="button" id="quick-rules-jump" class="quick-rules-jump">Rules</button><button id="zoom" data-enlarged="false">Enlarge board</button></div></div>
         <div id="board-rest" class="board-rest" hidden>Challenge paused. Your in-tab progress is retained.</div>
         <p id="board-zoom-help" class="secondary" role="status" hidden>Scroll inside the board to see the rest.</p>
         <div id="board-viewport" class="board-viewport" tabindex="0" role="region" aria-label="Puzzle board. Scroll to see more when enlarged."><div id="board"><div id="board-graphic"></div><div id="board-targets" role="group" aria-label="Choose a tile on the puzzle" hidden></div></div></div>
@@ -42,6 +42,7 @@
         <div id="editor">
           <div id="quick-rule-demo" class="quick-rule-demo" hidden><p>A is inside the highlighted triangle. Every region uses the numbers 1–9 once. Look for a number that hasn’t been used there.</p><button id="quick-demo-close" type="button">Got it</button></div>
           <div class="target-controls" role="group" aria-label="Spaces A and B"><button id="target-a" data-target="0" aria-pressed="false">A · Top tip</button><button id="target-b" data-target="67" aria-pressed="false">B · Bottom left</button></div>
+          <p id="quick-hint-cue" class="quick-hint-cue" role="status"></p>
           <div class="selection sr-only"><h3 id="selection-title">Choose A or B</h3><p id="selection-content" class="secondary">Only A and B can be filled in.</p></div>
           <div class="mode-controls" role="group" aria-label="Entry mode"><button id="mode-numbers" data-mode="numbers" aria-pressed="true">Numbers</button><button id="mode-notes" data-mode="notes" aria-pressed="false">Pencil marks</button></div>
           <p id="entry-help" class="secondary" role="status" aria-live="polite" hidden></p>
