@@ -1,33 +1,33 @@
 {
   "schema": 1,
   "kind": "tridoku-local-beta-bundle",
-  "bundleId": "9d0e6e27616608af11c4ea6d36927cf7eb700ca7c88dd3588c313599662a1177",
+  "bundleId": "de7ef688d3798525aa49fb67177d7696d40af815884d38cc44477915a1c9f5a3",
   "entry": "app/index.html",
   "files": [
     {
       "path": "app/classic.html",
-      "bytes": 2110,
-      "sha256": "a23d974ff6f5d7e249b8e939d103230f76212459e36cb5dcf2f169bbccceb007"
+      "bytes": 2322,
+      "sha256": "34911d7e2c5a122e68bce1db9baefa829c3ec4382f3d01153942d502c75ea701"
     },
     {
       "path": "app/index.html",
-      "bytes": 10977,
-      "sha256": "0d2630d339c5e060a3f49554bf7c5a07730cdb8476a70ced5a482ddb852c0621"
+      "bytes": 9728,
+      "sha256": "2a79ea47072c7efb89af77a75ac8671ed3d7b50146494065c2b1f4203b7d38d1"
     },
     {
       "path": "app/quick.html",
-      "bytes": 11979,
-      "sha256": "041a81654c82234bdfe36ac02cb83927dba9eca3d5c7e2f716d9450973780ad7"
+      "bytes": 11307,
+      "sha256": "e8c7c5a2ba8c5405c0f67e0b1adf8d8203380c2318ddf1a9aa93261f907f500e"
     },
     {
-      "path": "assets/board-DFDkF_oT.js",
+      "path": "assets/board-BW3Cjtx7.js",
       "bytes": 3160,
-      "sha256": "2ab0073ff525b44bad74ac9c6e7dc833e182c12714235bd44a090cd64a074703"
+      "sha256": "5b0fde546308adb5bbb13a364f70ed1fcf8bda91a0079e22de88774dc459bf4a"
     },
     {
-      "path": "assets/classic-C7t-DYV4.js",
-      "bytes": 74929,
-      "sha256": "aede1d9098b9593762703704d0ff1e2c9561478ef694668f42605343a392a155"
+      "path": "assets/classic-B1rFfWW3.js",
+      "bytes": 75058,
+      "sha256": "19382c34acde86929f6223db9f2802b45bfca4a711b6de2b6f275befb0cf410b"
     },
     {
       "path": "assets/classic-CGSoyGAz.css",
@@ -35,9 +35,9 @@
       "sha256": "674d60a3fdaef65ac8bd656efbe0148e842161126e3578e1a0b3c7388e77e1b9"
     },
     {
-      "path": "assets/daily-view-6229QkaY.js",
-      "bytes": 572738,
-      "sha256": "295465e483ada3645f3aa218e93de973c9bbd931900f8c537001e0ec5130cb98"
+      "path": "assets/daily-view-BB6dsCgy.js",
+      "bytes": 575985,
+      "sha256": "99cffc81fa17c7694e017a61496698b01ce5d7615d074c073bb0605678d044f1"
     },
     {
       "path": "assets/daily-view-BU82dMeJ.css",
@@ -45,39 +45,39 @@
       "sha256": "2b89615926ebb78705df4b061fee20f034aadcc12d6eb09015320d6b0e36d534"
     },
     {
-      "path": "assets/home-CCjRLOpz.css",
-      "bytes": 53132,
-      "sha256": "edbd152e65c005267803ac9b723c09e91bd03e33e3210ab1c267b31a4b1b788d"
+      "path": "assets/home-B9110v6E.css",
+      "bytes": 56889,
+      "sha256": "40dc7b27d869fe098146a6e9805b28a2cc2266bf75192976b15c4fe0eeb07eee"
     },
     {
-      "path": "assets/home-CW6aFgBr.js",
-      "bytes": 41261,
-      "sha256": "8e24c25f77e1a3e72afad122cc30e379fbbab8a1f4c5f25ef25402e3f4db9dc1"
+      "path": "assets/home-CS4HQ8CQ.js",
+      "bytes": 40279,
+      "sha256": "567cf77c99909666526b9ec05120dc55e58096dd561c6d250af615a80c2b91d8"
     },
     {
-      "path": "assets/quick-CLt1Dl8B.js",
-      "bytes": 51137,
-      "sha256": "7d4d63abc169bdab0a0fddbb15c38a1c06aee5c78d7e63ae75527db157f06339"
+      "path": "assets/quick-BRQ8a5oR.css",
+      "bytes": 42783,
+      "sha256": "477eb9d3062967e5d4cf17fd72585adc952b5a72f7903e21c0a5fe44750c13c3"
     },
     {
-      "path": "assets/quick-D17jPwqf.css",
-      "bytes": 42749,
-      "sha256": "5cac6f140e4fe96d019a989b4ada89255ab76502da9c42603d3961797e92c602"
+      "path": "assets/quick-Cn_TcHqQ.js",
+      "bytes": 50362,
+      "sha256": "fe6bcb6f6bd86d6c8e1ad6723cf3436b38dce55fc4f4a4826b3c9689d162fa0d"
     },
     {
-      "path": "assets/read-track-save-DOPS-rUp.js",
+      "path": "assets/read-track-save-DcyqorYj.js",
       "bytes": 1274,
-      "sha256": "7919c8ccc6826745036df113563a1ef0f97ac8e22720da73bcf721611d245097"
+      "sha256": "747d39fe93068782c8cf936bcbd58f09b624da496e34ea006d65a1d7cb3be796"
     },
     {
-      "path": "assets/track-bridge-BEAS4k3d.css",
-      "bytes": 7949,
-      "sha256": "caae4e394b77351fd21919768130f4a4f3afc66546bca36931eb940fa2006e8a"
+      "path": "assets/track-bridge-CPRhlxkh.js",
+      "bytes": 18024,
+      "sha256": "a5d04fd4d4f8979bfe8ba3049182a4ee21ad5cdc9a041d7200b1ba55416e4c33"
     },
     {
-      "path": "assets/track-bridge-BqLygsyY.js",
-      "bytes": 18027,
-      "sha256": "586b35d087a72da1e5c776b9c0d5ea4b4c41df3a03297ed2b37a4187be53cf29"
+      "path": "assets/track-bridge-p_F3Cy5c.css",
+      "bytes": 10076,
+      "sha256": "68130306a9adbcce2302beb27f10b151a59ac97e29ec2bda62080180bbe39080"
     },
     {
       "path": "brand/heritage-v1-apple-touch-icon.png",
