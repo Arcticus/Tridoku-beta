@@ -1,38 +1,38 @@
 {
   "schema": 1,
   "kind": "tridoku-local-beta-bundle",
-  "bundleId": "dbfcf2bcd4365a969e000cd6e796baa013a907fa5eea36c0e0fd46a5334db49e",
+  "bundleId": "2bd70a54b495e94ecf5971730358c6e68e5d2387f45621de6a5cf4a474c3e39a",
   "entry": "app/index.html",
   "files": [
     {
       "path": "app/classic.html",
       "bytes": 2322,
-      "sha256": "aa97ee2dae0f87446dde406d4fa146b30a31c449ba5472cb164884095e38ca65"
+      "sha256": "c6ee4f8ec8a2540e5b917658d54cebccdddc74bb29c704e07792032453f6d72d"
     },
     {
       "path": "app/index.html",
       "bytes": 9825,
-      "sha256": "fe197a1f3d321cc44b922a6d4f161f703fca3b11df4e36625dba3cc540e8444a"
+      "sha256": "4f667aeddc17888e354cc580969c8fbb60e00e65bc5972440ca3c59610d95664"
     },
     {
       "path": "app/quick.html",
       "bytes": 11369,
-      "sha256": "50131a36326aaea3ea9d3f204896d8de8f82a42dfaf817e4d0f1b15dd89ec842"
+      "sha256": "0e57aefac42242fdec49924dd13bb1466966e48f4f7f19ddce321ddb47121741"
     },
     {
-      "path": "assets/board-DyM6y_hh.js",
-      "bytes": 3702,
-      "sha256": "9aedc589a7f95a9f8e1ebeb0f4ada5ff888ae5fb3bd9da884776d9ea7a8147dc"
+      "path": "assets/board-DhLxPTIB.js",
+      "bytes": 3590,
+      "sha256": "e5a91959a374870793d5f2946e5e1629219a5812fe5a28158c8a473faa93bfd7"
     },
     {
-      "path": "assets/classic-CHp7yjwF.css",
-      "bytes": 35904,
-      "sha256": "e03262ebe856b820708826cca5937c64ce09493128920e75a8cc3c5cb9f9327b"
+      "path": "assets/classic-B_v6ks8g.css",
+      "bytes": 34888,
+      "sha256": "cee74580bb5a323eb3495926d5590ebc321f63eb700528a87e56aef43f3ce9d9"
     },
     {
-      "path": "assets/classic-DBmxNcIu.js",
-      "bytes": 75786,
-      "sha256": "cf11db2946b0f48a9463b09b1c074d7938e9dade9250338911427ceb42256b41"
+      "path": "assets/classic-Dd5xva-E.js",
+      "bytes": 75433,
+      "sha256": "dad74dd5456885ef3f4bf4278190bf327e56a1d17a1655354330175d67d95fc2"
     },
     {
       "path": "assets/daily-view-BU82dMeJ.css",
@@ -45,24 +45,24 @@
       "sha256": "a5d5a18956542f5a8ef6581a26b1789ed18f1aa7867b2c2138f3e38d96f083e9"
     },
     {
-      "path": "assets/home-Bx4AzIde.js",
+      "path": "assets/home-BBT0Cv3t.css",
+      "bytes": 56960,
+      "sha256": "c1a2e9608d548d8d55804bd75803a7f2047fc587a273f303934068e4f91dca0e"
+    },
+    {
+      "path": "assets/home-Dz6d88Np.js",
       "bytes": 40279,
-      "sha256": "ecd9c55ffa96ddbd7db5bd9a1392046b2497e2453cf8e754b5063955b6a451c9"
+      "sha256": "fa5106d862217d57bb3262bf09bcff96caf9fb84935240dd791803766d46f30a"
     },
     {
-      "path": "assets/home-P6ig74ym.css",
-      "bytes": 57068,
-      "sha256": "b5bdc5b82a34cbc5a09fc8e04b07ddd3e2d717922b2a330895186af92d0eec7d"
+      "path": "assets/quick-2RNXHHhs.css",
+      "bytes": 43876,
+      "sha256": "1539cee47038c01a519e8d19b542580b8d052657ce121eb334cd308ab7097b37"
     },
     {
-      "path": "assets/quick-B-vQvz1q.js",
-      "bytes": 50713,
-      "sha256": "c00fa605dcb5f134b380efb8178a4d997b45bbc84f3eaa4e3bd64a1618f74527"
-    },
-    {
-      "path": "assets/quick-Cbv1IkT0.css",
-      "bytes": 44822,
-      "sha256": "772939b6c4f80c1dad993deb0ef9b81df7476d68355ff7bd9709dfdda56ebc02"
+      "path": "assets/quick-Cd56kpgu.js",
+      "bytes": 51105,
+      "sha256": "86ce7402cbd4eb9f524cd03210bb212bff597a478816b067a3c51299fc635a77"
     },
     {
       "path": "assets/read-track-save-CSWKZIlO.js",
@@ -70,14 +70,14 @@
       "sha256": "0538d83b9111c18bc6226fc3fce0b343303b44e6e4301c9b6ffa5f6dde9595a7"
     },
     {
-      "path": "assets/track-bridge-BI3cNfl4.js",
-      "bytes": 19342,
-      "sha256": "5ee573e78f1da82638a520d2290d540c38d4340c70adb6e776893364f3f22a87"
-    },
-    {
       "path": "assets/track-bridge-BUOdzWjF.css",
       "bytes": 10290,
       "sha256": "a954034032041218287ac5de2303aa6ba261cba20ddea69848e99aab3d1ff1d3"
+    },
+    {
+      "path": "assets/track-bridge-Dqoxylev.js",
+      "bytes": 18265,
+      "sha256": "4da3ef821586fe665d69a2163651b78bdb6aa61ee4c941173a784b2b83d30e72"
     },
     {
       "path": "brand/heritage-v1-apple-touch-icon.png",
@@ -131,8 +131,8 @@
     },
     {
       "path": "build-audit.json",
-      "bytes": 6324,
-      "sha256": "89bc3160d1068cdec1a5df4b06e07ef2d9bacaf489cb3e5c1c4e78669220a2c6"
+      "bytes": 6296,
+      "sha256": "5948a23cfe742864e15c9c52fe56f8ac4183b731c4ea86c827261d4179b813a0"
     }
   ]
 }
