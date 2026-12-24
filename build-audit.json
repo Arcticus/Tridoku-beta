@@ -53,6 +53,7 @@
     "app/practice-compact.css",
     "app/practice.ts",
     "app/profile.ts",
+    "app/puzzle-picker.ts",
     "app/quick-content.ts",
     "app/quick-entry.ts",
     "app/quick-game.ts",
