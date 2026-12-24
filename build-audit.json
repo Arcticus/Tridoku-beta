@@ -187,6 +187,7 @@
     "ui/reliability-views.ts",
     "ui/rule-icon.ts",
     "ui/rules-guide.ts",
+    "ui/save-version-time.ts",
     "ui/storage/indexeddb.ts",
     "ui/storage/journal-recovery.ts",
     "ui/storage/journal.ts",
